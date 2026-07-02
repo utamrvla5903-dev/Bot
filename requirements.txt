@@ -1,0 +1,5 @@
+curl_cffi
+fake_useragent
+python-telegram-bot
+requests
+
